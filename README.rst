@@ -377,3 +377,10 @@ demonstrated in the course as we will be using IntelliJ.
 Each ticket will contain the command to run that ticket's specific unit tests.
 When running the Unit Tests or the Application from the shell, make sure that
 you are in the same directory as the ``pom.xml`` file.
+
+Konfiguracja przez zmienne środowiskowe
+=======================================
+
+``mflix/src/main/resources/application.properties`` czyta ``MONGODB_URI`` oraz ``JWT_SECRET``
+(ustaw własny, losowy sekret JWT; wartość domyślna jest tylko placeholderem).
+Budowanie: ``cd mflix && mvn -B verify``.
